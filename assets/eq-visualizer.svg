@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="Animated frequency response EQ curve visualizer">
+  <defs>
+    <linearGradient id="eqBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111830"/>
+    </linearGradient>
+    <linearGradient id="curveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="35%" stop-color="#38bdf8"/>
+      <stop offset="70%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="curveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="curveGlow" x="-5%" y="-25%" width="110%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="plotClip">
+      <rect x="80" y="56" width="1060" height="188"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="286" rx="16" fill="url(#eqBg)" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <circle cx="38" cy="36" r="5" fill="#38bdf8">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="52" y="41" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.6" fill="#e2e8f0">REAL-TIME FREQUENCY RESPONSE</text>
+  <text x="330" y="41" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11.5" fill="#64748b">•  127 BANDS  •  LOGARITHMIC SCALE  •  0.1 dB STEP</text>
+    <text x="1140" y="42" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#a78bfa" opacity="0">
+      PROFILE: BASS BOOST
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.17;0.20;1" dur="15s" begin="0s" repeatCount="indefinite"/>
+    </text>
+    <text x="1140" y="42" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#a78bfa" opacity="0">
+      PROFILE: V-SHAPE
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.17;0.20;1" dur="15s" begin="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="1140" y="42" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#a78bfa" opacity="0">
+      PROFILE: VOCAL PRESENCE
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.17;0.20;1" dur="15s" begin="6s" repeatCount="indefinite"/>
+    </text>
+    <text x="1140" y="42" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#a78bfa" opacity="0">
+      PROFILE: WARM TILT
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.17;0.20;1" dur="15s" begin="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="1140" y="42" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#a78bfa" opacity="0">
+      PROFILE: HARMAN TARGET
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.17;0.20;1" dur="15s" begin="12s" repeatCount="indefinite"/>
+    </text>
+
+  <!-- Grid -->
+  <g>
+    <line x1="80" y1="66.0" x2="1140" y2="66.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="68" y="70.0" text-anchor="end" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">+20 dB</text>
+    <line x1="80" y1="108.0" x2="1140" y2="108.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="68" y="112.0" text-anchor="end" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">+10 dB</text>
+    <line x1="80" y1="150.0" x2="1140" y2="150.0" stroke="#475569" stroke-width="1.2"/>
+    <text x="68" y="154.0" text-anchor="end" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">0 dB</text>
+    <line x1="80" y1="192.0" x2="1140" y2="192.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="68" y="196.0" text-anchor="end" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">-10 dB</text>
+    <line x1="80" y1="234.0" x2="1140" y2="234.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="68" y="238.0" text-anchor="end" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">-20 dB</text>
+    <line x1="80.0" y1="66" x2="80.0" y2="234" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="80.0" y="254" text-anchor="middle" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">20</text>
+    <line x1="220.6" y1="66" x2="220.6" y2="234" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="220.6" y="254" text-anchor="middle" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">50</text>
+    <line x1="327.0" y1="66" x2="327.0" y2="234" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="327.0" y="254" text-anchor="middle" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">100</text>
+    <line x1="433.3" y1="66" x2="433.3" y2="234" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="433.3" y="254" text-anchor="middle" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">200</text>
+    <line x1="573.9" y1="66" x2="573.9" y2="234" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="573.9" y="254" text-anchor="middle" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">500</text>
+    <line x1="680.3" y1="66" x2="680.3" y2="234" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="680.3" y="254" text-anchor="middle" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">1k</text>
+    <line x1="786.7" y1="66" x2="786.7" y2="234" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="786.7" y="254" text-anchor="middle" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">2k</text>
+    <line x1="927.3" y1="66" x2="927.3" y2="234" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="927.3" y="254" text-anchor="middle" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">5k</text>
+    <line x1="1033.6" y1="66" x2="1033.6" y2="234" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="1033.6" y="254" text-anchor="middle" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">10k</text>
+    <line x1="1140.0" y1="66" x2="1140.0" y2="234" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="1140.0" y="254" text-anchor="middle" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="11" fill="#64748b">20k</text>
+  </g>
+
+  <!-- Subtle sweep scanner -->
+  <g clip-path="url(#plotClip)">
+    <rect x="-40" y="66" width="120" height="168" fill="url(#scanGrad)">
+      <animate attributeName="x" values="-40;1140" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Morphing EQ area fill -->
+  <path d="M 80.0 110.1 C 94.3 110.8 137.8 112.4 165.9 114.3 C 194.0 116.2 221.7 118.4 248.6 121.4 C 275.4 124.5 298.9 128.6 327.0 132.4 C 355.1 136.1 387.4 140.9 417.2 144.1 C 446.9 147.3 476.9 150.0 505.5 151.7 C 534.0 153.4 559.4 154.1 588.6 154.2 C 617.7 154.3 650.0 153.4 680.3 152.5 C 710.6 151.7 740.8 150.6 770.5 149.2 C 800.2 147.8 828.9 145.5 858.8 144.1 C 888.7 142.7 919.7 141.0 950.0 140.8 C 980.4 140.5 1009.5 141.5 1041.1 142.4 C 1072.8 143.4 1123.5 145.9 1140.0 146.6 L 1140.0 150.0 L 80.0 150.0 Z" fill="url(#curveFill)" clip-path="url(#plotClip)">
+    <animate attributeName="d" values="M 80.0 110.1 C 94.3 110.8 137.8 112.4 165.9 114.3 C 194.0 116.2 221.7 118.4 248.6 121.4 C 275.4 124.5 298.9 128.6 327.0 132.4 C 355.1 136.1 387.4 140.9 417.2 144.1 C 446.9 147.3 476.9 150.0 505.5 151.7 C 534.0 153.4 559.4 154.1 588.6 154.2 C 617.7 154.3 650.0 153.4 680.3 152.5 C 710.6 151.7 740.8 150.6 770.5 149.2 C 800.2 147.8 828.9 145.5 858.8 144.1 C 888.7 142.7 919.7 141.0 950.0 140.8 C 980.4 140.5 1009.5 141.5 1041.1 142.4 C 1072.8 143.4 1123.5 145.9 1140.0 146.6 L 1140.0 150.0 L 80.0 150.0 Z;M 80.0 116.4 C 94.3 117.0 137.8 118.0 165.9 119.8 C 194.0 121.5 221.7 123.8 248.6 126.9 C 275.4 130.0 298.9 133.8 327.0 138.2 C 355.1 142.7 387.4 149.0 417.2 153.4 C 446.9 157.8 476.9 161.6 505.5 164.7 C 534.0 167.8 559.4 170.9 588.6 171.8 C 617.7 172.8 650.0 172.1 680.3 170.2 C 710.6 168.3 740.8 165.1 770.5 160.5 C 800.2 155.9 828.9 148.2 858.8 142.4 C 888.7 136.6 919.7 128.9 950.0 125.6 C 980.4 122.3 1009.5 121.6 1041.1 122.7 C 1072.8 123.8 1123.5 130.8 1140.0 132.4 L 1140.0 150.0 L 80.0 150.0 Z;M 80.0 163.4 C 94.3 162.9 137.8 161.5 165.9 160.1 C 194.0 158.7 221.7 156.7 248.6 155.0 C 275.4 153.4 298.9 151.4 327.0 150.0 C 355.1 148.6 387.4 148.2 417.2 146.6 C 446.9 145.1 476.9 143.3 505.5 140.8 C 534.0 138.2 559.4 133.9 588.6 131.1 C 617.7 128.3 650.0 126.3 680.3 124.0 C 710.6 121.6 740.8 117.0 770.5 117.2 C 800.2 117.5 828.9 122.0 858.8 125.6 C 888.7 129.3 919.7 135.2 950.0 139.1 C 980.4 143.0 1009.5 146.3 1041.1 149.2 C 1072.8 152.0 1123.5 155.1 1140.0 156.3 L 1140.0 150.0 L 80.0 150.0 Z;M 80.0 127.3 C 94.3 127.9 137.8 129.6 165.9 130.7 C 194.0 131.8 221.7 132.8 248.6 134.0 C 275.4 135.3 298.9 136.8 327.0 138.2 C 355.1 139.6 387.4 141.0 417.2 142.4 C 446.9 143.8 476.9 145.4 505.5 146.6 C 534.0 147.9 559.4 148.7 588.6 150.0 C 617.7 151.3 650.0 152.8 680.3 154.2 C 710.6 155.6 740.8 156.9 770.5 158.4 C 800.2 159.9 828.9 161.8 858.8 163.4 C 888.7 165.1 919.7 166.8 950.0 168.5 C 980.4 170.2 1009.5 171.8 1041.1 173.5 C 1072.8 175.2 1123.5 177.7 1140.0 178.6 L 1140.0 150.0 L 80.0 150.0 Z;M 80.0 122.7 C 94.3 122.9 137.8 122.9 165.9 124.0 C 194.0 125.0 221.7 126.5 248.6 129.0 C 275.4 131.5 298.9 135.7 327.0 139.1 C 355.1 142.4 387.4 146.4 417.2 149.2 C 446.9 152.0 476.9 155.2 505.5 155.9 C 534.0 156.6 559.4 154.6 588.6 153.4 C 617.7 152.1 650.0 150.6 680.3 148.3 C 710.6 146.1 740.8 143.3 770.5 139.9 C 800.2 136.6 828.9 129.3 858.8 128.2 C 888.7 127.0 919.7 130.4 950.0 133.2 C 980.4 136.0 1009.5 140.8 1041.1 145.0 C 1072.8 149.2 1123.5 156.2 1140.0 158.4 L 1140.0 150.0 L 80.0 150.0 Z;M 80.0 110.1 C 94.3 110.8 137.8 112.4 165.9 114.3 C 194.0 116.2 221.7 118.4 248.6 121.4 C 275.4 124.5 298.9 128.6 327.0 132.4 C 355.1 136.1 387.4 140.9 417.2 144.1 C 446.9 147.3 476.9 150.0 505.5 151.7 C 534.0 153.4 559.4 154.1 588.6 154.2 C 617.7 154.3 650.0 153.4 680.3 152.5 C 710.6 151.7 740.8 150.6 770.5 149.2 C 800.2 147.8 828.9 145.5 858.8 144.1 C 888.7 142.7 919.7 141.0 950.0 140.8 C 980.4 140.5 1009.5 141.5 1041.1 142.4 C 1072.8 143.4 1123.5 145.9 1140.0 146.6 L 1140.0 150.0 L 80.0 150.0 Z" dur="15s" repeatCount="indefinite" calcMode="spline" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+  </path>
+
+  <!-- Morphing EQ stroke with glow -->
+  <path d="M 80.0 110.1 C 94.3 110.8 137.8 112.4 165.9 114.3 C 194.0 116.2 221.7 118.4 248.6 121.4 C 275.4 124.5 298.9 128.6 327.0 132.4 C 355.1 136.1 387.4 140.9 417.2 144.1 C 446.9 147.3 476.9 150.0 505.5 151.7 C 534.0 153.4 559.4 154.1 588.6 154.2 C 617.7 154.3 650.0 153.4 680.3 152.5 C 710.6 151.7 740.8 150.6 770.5 149.2 C 800.2 147.8 828.9 145.5 858.8 144.1 C 888.7 142.7 919.7 141.0 950.0 140.8 C 980.4 140.5 1009.5 141.5 1041.1 142.4 C 1072.8 143.4 1123.5 145.9 1140.0 146.6" fill="none" stroke="url(#curveStroke)" stroke-width="3.2" stroke-linecap="round" filter="url(#curveGlow)" clip-path="url(#plotClip)">
+    <animate attributeName="d" values="M 80.0 110.1 C 94.3 110.8 137.8 112.4 165.9 114.3 C 194.0 116.2 221.7 118.4 248.6 121.4 C 275.4 124.5 298.9 128.6 327.0 132.4 C 355.1 136.1 387.4 140.9 417.2 144.1 C 446.9 147.3 476.9 150.0 505.5 151.7 C 534.0 153.4 559.4 154.1 588.6 154.2 C 617.7 154.3 650.0 153.4 680.3 152.5 C 710.6 151.7 740.8 150.6 770.5 149.2 C 800.2 147.8 828.9 145.5 858.8 144.1 C 888.7 142.7 919.7 141.0 950.0 140.8 C 980.4 140.5 1009.5 141.5 1041.1 142.4 C 1072.8 143.4 1123.5 145.9 1140.0 146.6;M 80.0 116.4 C 94.3 117.0 137.8 118.0 165.9 119.8 C 194.0 121.5 221.7 123.8 248.6 126.9 C 275.4 130.0 298.9 133.8 327.0 138.2 C 355.1 142.7 387.4 149.0 417.2 153.4 C 446.9 157.8 476.9 161.6 505.5 164.7 C 534.0 167.8 559.4 170.9 588.6 171.8 C 617.7 172.8 650.0 172.1 680.3 170.2 C 710.6 168.3 740.8 165.1 770.5 160.5 C 800.2 155.9 828.9 148.2 858.8 142.4 C 888.7 136.6 919.7 128.9 950.0 125.6 C 980.4 122.3 1009.5 121.6 1041.1 122.7 C 1072.8 123.8 1123.5 130.8 1140.0 132.4;M 80.0 163.4 C 94.3 162.9 137.8 161.5 165.9 160.1 C 194.0 158.7 221.7 156.7 248.6 155.0 C 275.4 153.4 298.9 151.4 327.0 150.0 C 355.1 148.6 387.4 148.2 417.2 146.6 C 446.9 145.1 476.9 143.3 505.5 140.8 C 534.0 138.2 559.4 133.9 588.6 131.1 C 617.7 128.3 650.0 126.3 680.3 124.0 C 710.6 121.6 740.8 117.0 770.5 117.2 C 800.2 117.5 828.9 122.0 858.8 125.6 C 888.7 129.3 919.7 135.2 950.0 139.1 C 980.4 143.0 1009.5 146.3 1041.1 149.2 C 1072.8 152.0 1123.5 155.1 1140.0 156.3;M 80.0 127.3 C 94.3 127.9 137.8 129.6 165.9 130.7 C 194.0 131.8 221.7 132.8 248.6 134.0 C 275.4 135.3 298.9 136.8 327.0 138.2 C 355.1 139.6 387.4 141.0 417.2 142.4 C 446.9 143.8 476.9 145.4 505.5 146.6 C 534.0 147.9 559.4 148.7 588.6 150.0 C 617.7 151.3 650.0 152.8 680.3 154.2 C 710.6 155.6 740.8 156.9 770.5 158.4 C 800.2 159.9 828.9 161.8 858.8 163.4 C 888.7 165.1 919.7 166.8 950.0 168.5 C 980.4 170.2 1009.5 171.8 1041.1 173.5 C 1072.8 175.2 1123.5 177.7 1140.0 178.6;M 80.0 122.7 C 94.3 122.9 137.8 122.9 165.9 124.0 C 194.0 125.0 221.7 126.5 248.6 129.0 C 275.4 131.5 298.9 135.7 327.0 139.1 C 355.1 142.4 387.4 146.4 417.2 149.2 C 446.9 152.0 476.9 155.2 505.5 155.9 C 534.0 156.6 559.4 154.6 588.6 153.4 C 617.7 152.1 650.0 150.6 680.3 148.3 C 710.6 146.1 740.8 143.3 770.5 139.9 C 800.2 136.6 828.9 129.3 858.8 128.2 C 888.7 127.0 919.7 130.4 950.0 133.2 C 980.4 136.0 1009.5 140.8 1041.1 145.0 C 1072.8 149.2 1123.5 156.2 1140.0 158.4;M 80.0 110.1 C 94.3 110.8 137.8 112.4 165.9 114.3 C 194.0 116.2 221.7 118.4 248.6 121.4 C 275.4 124.5 298.9 128.6 327.0 132.4 C 355.1 136.1 387.4 140.9 417.2 144.1 C 446.9 147.3 476.9 150.0 505.5 151.7 C 534.0 153.4 559.4 154.1 588.6 154.2 C 617.7 154.3 650.0 153.4 680.3 152.5 C 710.6 151.7 740.8 150.6 770.5 149.2 C 800.2 147.8 828.9 145.5 858.8 144.1 C 888.7 142.7 919.7 141.0 950.0 140.8 C 980.4 140.5 1009.5 141.5 1041.1 142.4 C 1072.8 143.4 1123.5 145.9 1140.0 146.6" dur="15s" repeatCount="indefinite" calcMode="spline" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+  </path>
+
+  <!-- Control dots -->
+  <g filter="url(#curveGlow)">
+    <circle cx="80.0" cy="110.1" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2">
+      <animate attributeName="cy" values="110.1;116.4;163.4;127.3;122.7;110.1" dur="15s" repeatCount="indefinite" calcMode="spline" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </circle>
+    <circle cx="248.6" cy="121.4" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2">
+      <animate attributeName="cy" values="121.4;126.9;155.0;134.0;129.0;121.4" dur="15s" repeatCount="indefinite" calcMode="spline" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </circle>
+    <circle cx="417.2" cy="144.1" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2">
+      <animate attributeName="cy" values="144.1;153.4;146.6;142.4;149.2;144.1" dur="15s" repeatCount="indefinite" calcMode="spline" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </circle>
+    <circle cx="588.6" cy="154.2" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2">
+      <animate attributeName="cy" values="154.2;171.8;131.1;150.0;153.4;154.2" dur="15s" repeatCount="indefinite" calcMode="spline" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </circle>
+    <circle cx="770.5" cy="149.2" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2">
+      <animate attributeName="cy" values="149.2;160.5;117.2;158.4;139.9;149.2" dur="15s" repeatCount="indefinite" calcMode="spline" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </circle>
+    <circle cx="950.0" cy="140.8" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2">
+      <animate attributeName="cy" values="140.8;125.6;139.1;168.5;133.2;140.8" dur="15s" repeatCount="indefinite" calcMode="spline" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </circle>
+    <circle cx="1140.0" cy="146.6" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2">
+      <animate attributeName="cy" values="146.6;132.4;156.3;178.6;158.4;146.6" dur="15s" repeatCount="indefinite" calcMode="spline" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </circle>
+  </g>
+
+  <!-- Axis label -->
+  <text x="610.0" y="274" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#64748b">FREQUENCY (Hz)</text>
+</svg>

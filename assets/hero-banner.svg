@@ -1,0 +1,408 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="GraphicEQ Editor animated banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d1f"/>
+      <stop offset="50%" stop-color="#111830"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6">
+        <animate attributeName="stop-color" values="#3b82f6;#8b5cf6;#06b6d4;#10b981;#3b82f6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#8b5cf6">
+        <animate attributeName="stop-color" values="#8b5cf6;#06b6d4;#10b981;#3b82f6;#8b5cf6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#10b981">
+        <animate attributeName="stop-color" values="#10b981;#3b82f6;#8b5cf6;#06b6d4;#10b981" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="barGradA" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="65%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="barGradB" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#5b21b6"/>
+      <stop offset="65%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="barGradC" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="65%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.32"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="336" rx="18"/>
+    </clipPath>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="panelGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#grid)"/>
+
+    <!-- Ambient breathing glow orbs -->
+    <circle cx="220" cy="140" r="240" fill="url(#glowBlue)">
+      <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="140;180;140" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="220;260;220" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="940" cy="170" r="260" fill="url(#glowViolet)">
+      <animate attributeName="cx" values="940;890;940" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="170;130;170" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="240;280;240" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="660" cy="300" r="190" fill="url(#glowEmerald)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Status pill -->
+    <g transform="translate(64, 58)">
+      <rect x="0" y="0" width="228" height="28" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4.5" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="18" cy="14" r="4.5" fill="none" stroke="#10b981" stroke-width="1.2">
+        <animate attributeName="r" values="4.5;10;4.5" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;0;0.8" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="18.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#cbd5e1">LIVE • 100% CLIENT-SIDE</text>
+    </g>
+
+    <!-- Main title -->
+    <text x="64" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5" fill="url(#titleGrad)">GraphicEQ Editor</text>
+
+    <!-- Subtitle -->
+    <text x="64" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#94a3b8">Sculpt 127-band audio curves in your browser for Wavelet</text>
+
+    <!-- Subtle animated bar under subtitle -->
+    <rect x="64" y="214" width="110" height="3" rx="1.5" fill="url(#accentLine)">
+      <animate attributeName="width" values="80;150;80" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Feature pills -->
+    <g transform="translate(64, 240)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="136" height="32" rx="8" fill="#1e293b" fill-opacity="0.85" stroke="#3b82f6" stroke-opacity="0.5"/>
+      <text x="68" y="20.5" text-anchor="middle" fill="#93c5fd">127 EQ Bands</text>
+
+      <rect x="148" y="0" width="144" height="32" rx="8" fill="#1e293b" fill-opacity="0.85" stroke="#8b5cf6" stroke-opacity="0.5"/>
+      <text x="220" y="20.5" text-anchor="middle" fill="#c4b5fd">20 Hz – 20 kHz</text>
+
+      <rect x="304" y="0" width="146" height="32" rx="8" fill="#1e293b" fill-opacity="0.85" stroke="#10b981" stroke-opacity="0.5"/>
+      <text x="377" y="20.5" text-anchor="middle" fill="#6ee7b7">Web Audio API</text>
+
+      <rect x="462" y="0" width="118" height="32" rx="8" fill="#1e293b" fill-opacity="0.85" stroke="#06b6d4" stroke-opacity="0.5"/>
+      <text x="521" y="20.5" text-anchor="middle" fill="#67e8f9">Zero Build</text>
+    </g>
+
+    <!-- Right-side glass equalizer panel -->
+    <g>
+      <rect x="690" y="54" width="474" height="242" rx="16" fill="#0b1120" fill-opacity="0.78" stroke="#334155" stroke-width="1.2"/>
+      <!-- Subtle horizontal dB guides -->
+      <line x1="712" y1="92" x2="1142" y2="92" stroke="#334155" stroke-width="0.7" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="712" y1="142" x2="1142" y2="142" stroke="#334155" stroke-width="0.7" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="712" y1="192" x2="1142" y2="192" stroke="#334155" stroke-width="0.7" stroke-dasharray="3 5" opacity="0.6"/>
+      <!-- Panel label -->
+      <text x="716" y="76" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#64748b">SPECTRUM • ±20.0 dB</text>
+      <text x="1140" y="76" text-anchor="end" font-family="'SF Mono', Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#38bdf8">WAVELET READY</text>
+
+      <!-- Baseline -->
+      <line x1="712" y1="241" x2="1142" y2="241" stroke="#475569" stroke-width="1" opacity="0.7"/>
+
+      <!-- Equalizer reflections -->
+    <rect x="716" y="244" width="12" height="12" rx="3" fill="url(#barGradA)" opacity="0.18">
+      <animate attributeName="height" values="12;11;10;5;12" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="734" y="244" width="12" height="14" rx="3" fill="url(#barGradB)" opacity="0.18">
+      <animate attributeName="height" values="14;13;10;5;14" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="752" y="244" width="12" height="15" rx="3" fill="url(#barGradC)" opacity="0.18">
+      <animate attributeName="height" values="15;17;5;10;15" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="770" y="244" width="12" height="19" rx="3" fill="url(#barGradA)" opacity="0.18">
+      <animate attributeName="height" values="19;14;5;21;19" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="788" y="244" width="12" height="24" rx="3" fill="url(#barGradB)" opacity="0.18">
+      <animate attributeName="height" values="24;5;12;24;24" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="806" y="244" width="12" height="19" rx="3" fill="url(#barGradC)" opacity="0.18">
+      <animate attributeName="height" values="19;5;23;21;19" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="824" y="244" width="12" height="7" rx="3" fill="url(#barGradA)" opacity="0.18">
+      <animate attributeName="height" values="7;13;25;22;7" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="842" y="244" width="12" height="5" rx="3" fill="url(#barGradB)" opacity="0.18">
+      <animate attributeName="height" values="5;23;24;26;5" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="860" y="244" width="12" height="14" rx="3" fill="url(#barGradC)" opacity="0.18">
+      <animate attributeName="height" values="14;24;28;19;14" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="878" y="244" width="12" height="22" rx="3" fill="url(#barGradA)" opacity="0.18">
+      <animate attributeName="height" values="22;25;32;6;22" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="896" y="244" width="12" height="21" rx="3" fill="url(#barGradB)" opacity="0.18">
+      <animate attributeName="height" values="21;32;22;5;21" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="914" y="244" width="12" height="24" rx="3" fill="url(#barGradC)" opacity="0.18">
+      <animate attributeName="height" values="24;36;7;17;24" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="932" y="244" width="12" height="35" rx="3" fill="url(#barGradA)" opacity="0.18">
+      <animate attributeName="height" values="35;24;5;27;35" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="950" y="244" width="12" height="38" rx="3" fill="url(#barGradB)" opacity="0.18">
+      <animate attributeName="height" values="38;8;16;26;38" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="968" y="244" width="12" height="25" rx="3" fill="url(#barGradC)" opacity="0.18">
+      <animate attributeName="height" values="25;7;22;25;25" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="986" y="244" width="12" height="10" rx="3" fill="url(#barGradA)" opacity="0.18">
+      <animate attributeName="height" values="10;15;21;31;10" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1004" y="244" width="12" height="9" rx="3" fill="url(#barGradB)" opacity="0.18">
+      <animate attributeName="height" values="9;17;22;31;9" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1022" y="244" width="12" height="13" rx="3" fill="url(#barGradC)" opacity="0.18">
+      <animate attributeName="height" values="13;15;29;19;13" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1040" y="244" width="12" height="12" rx="3" fill="url(#barGradA)" opacity="0.18">
+      <animate attributeName="height" values="12;18;29;6;12" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1058" y="244" width="12" height="10" rx="3" fill="url(#barGradB)" opacity="0.18">
+      <animate attributeName="height" values="10;26;17;5;10" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1076" y="244" width="12" height="14" rx="3" fill="url(#barGradC)" opacity="0.18">
+      <animate attributeName="height" values="14;25;6;10;14" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1094" y="244" width="12" height="21" rx="3" fill="url(#barGradA)" opacity="0.18">
+      <animate attributeName="height" values="21;14;5;12;21" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1112" y="244" width="12" height="19" rx="3" fill="url(#barGradB)" opacity="0.18">
+      <animate attributeName="height" values="19;6;8;9;19" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1130" y="244" width="12" height="11" rx="3" fill="url(#barGradC)" opacity="0.18">
+      <animate attributeName="height" values="11;5;7;10;11" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+
+      <!-- Equalizer bars -->
+      <g>
+    <rect x="716" y="197" width="12" height="43" rx="4" fill="url(#barGradA)">
+      <animate attributeName="y" values="197;199;201;222;197" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="43;41;39;18;43" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="734" y="187" width="12" height="53" rx="4" fill="url(#barGradB)">
+      <animate attributeName="y" values="187;191;203;222;187" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="53;49;37;18;53" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="752" y="185" width="12" height="55" rx="4" fill="url(#barGradC)">
+      <animate attributeName="y" values="185;178;222;203;185" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="55;62;18;37;55" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="770" y="169" width="12" height="71" rx="4" fill="url(#barGradA)">
+      <animate attributeName="y" values="169;188;222;163;169" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="71;52;18;77;71" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="788" y="152" width="12" height="88" rx="4" fill="url(#barGradB)">
+      <animate attributeName="y" values="152;220;196;152;152" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="88;20;44;88;88" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="806" y="172" width="12" height="68" rx="4" fill="url(#barGradC)">
+      <animate attributeName="y" values="172;222;156;163;172" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="68;18;84;77;68" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="824" y="214" width="12" height="26" rx="4" fill="url(#barGradA)">
+      <animate attributeName="y" values="214;192;148;158;214" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="26;48;92;82;26" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="842" y="222" width="12" height="18" rx="4" fill="url(#barGradB)">
+      <animate attributeName="y" values="222;155;154;146;222" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="18;85;86;94;18" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="860" y="188" width="12" height="52" rx="4" fill="url(#barGradC)">
+      <animate attributeName="y" values="188;152;138;169;188" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="52;88;102;71;52" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="878" y="161" width="12" height="79" rx="4" fill="url(#barGradA)">
+      <animate attributeName="y" values="161;150;125;216;161" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="79;90;115;24;79" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="896" y="163" width="12" height="77" rx="4" fill="url(#barGradB)">
+      <animate attributeName="y" values="163;123;159;222;163" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="77;117;81;18;77" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="914" y="152" width="12" height="88" rx="4" fill="url(#barGradC)">
+      <animate attributeName="y" values="152;110;213;178;152" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="88;130;27;62;88" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="932" y="115" width="12" height="125" rx="4" fill="url(#barGradA)">
+      <animate attributeName="y" values="115;152;221;141;115" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="125;88;19;99;125" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="950" y="104" width="12" height="136" rx="4" fill="url(#barGradB)">
+      <animate attributeName="y" values="104;208;182;144;104" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="136;32;58;96;136" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="968" y="150" width="12" height="90" rx="4" fill="url(#barGradC)">
+      <animate attributeName="y" values="150;215;158;148;150" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="90;25;82;92;90" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="986" y="202" width="12" height="38" rx="4" fill="url(#barGradA)">
+      <animate attributeName="y" values="202;186;164;129;202" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="38;54;76;111;38" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1004" y="207" width="12" height="33" rx="4" fill="url(#barGradB)">
+      <animate attributeName="y" values="207;176;159;127;207" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="33;64;81;113;33" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1022" y="191" width="12" height="49" rx="4" fill="url(#barGradC)">
+      <animate attributeName="y" values="191;185;133;171;191" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="49;55;107;69;49" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1040" y="194" width="12" height="46" rx="4" fill="url(#barGradA)">
+      <animate attributeName="y" values="194;173;134;218;194" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="46;67;106;22;46" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1058" y="204" width="12" height="36" rx="4" fill="url(#barGradB)">
+      <animate attributeName="y" values="204;146;177;221;204" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="36;94;63;19;36" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1076" y="188" width="12" height="52" rx="4" fill="url(#barGradC)">
+      <animate attributeName="y" values="188;149;216;201;188" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="52;91;24;39;52" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1094" y="164" width="12" height="76" rx="4" fill="url(#barGradA)">
+      <animate attributeName="y" values="164;187;220;197;164" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="76;53;20;43;76" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1112" y="170" width="12" height="70" rx="4" fill="url(#barGradB)">
+      <animate attributeName="y" values="170;217;211;206;170" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="70;23;29;34;70" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1130" y="200" width="12" height="40" rx="4" fill="url(#barGradC)">
+      <animate attributeName="y" values="200;220;215;203;200" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <animate attributeName="height" values="40;20;25;37;40" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+      </g>
+
+      <!-- Glowing peak caps -->
+      <g filter="url(#softGlow)">
+    <rect x="716" y="191" width="12" height="3" rx="1.5" fill="#38bdf8" opacity="0.95">
+      <animate attributeName="y" values="191;193;195;216;191" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="734" y="181" width="12" height="3" rx="1.5" fill="#a78bfa" opacity="0.95">
+      <animate attributeName="y" values="181;185;197;216;181" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="752" y="179" width="12" height="3" rx="1.5" fill="#34d399" opacity="0.95">
+      <animate attributeName="y" values="179;172;216;197;179" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="770" y="163" width="12" height="3" rx="1.5" fill="#38bdf8" opacity="0.95">
+      <animate attributeName="y" values="163;182;216;157;163" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="788" y="146" width="12" height="3" rx="1.5" fill="#a78bfa" opacity="0.95">
+      <animate attributeName="y" values="146;214;190;146;146" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="806" y="166" width="12" height="3" rx="1.5" fill="#34d399" opacity="0.95">
+      <animate attributeName="y" values="166;216;150;157;166" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="824" y="208" width="12" height="3" rx="1.5" fill="#38bdf8" opacity="0.95">
+      <animate attributeName="y" values="208;186;142;152;208" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="842" y="216" width="12" height="3" rx="1.5" fill="#a78bfa" opacity="0.95">
+      <animate attributeName="y" values="216;149;148;140;216" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="860" y="182" width="12" height="3" rx="1.5" fill="#34d399" opacity="0.95">
+      <animate attributeName="y" values="182;146;132;163;182" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="878" y="155" width="12" height="3" rx="1.5" fill="#38bdf8" opacity="0.95">
+      <animate attributeName="y" values="155;144;119;210;155" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="896" y="157" width="12" height="3" rx="1.5" fill="#a78bfa" opacity="0.95">
+      <animate attributeName="y" values="157;117;153;216;157" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="914" y="146" width="12" height="3" rx="1.5" fill="#34d399" opacity="0.95">
+      <animate attributeName="y" values="146;104;207;172;146" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="932" y="109" width="12" height="3" rx="1.5" fill="#38bdf8" opacity="0.95">
+      <animate attributeName="y" values="109;146;215;135;109" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="950" y="98" width="12" height="3" rx="1.5" fill="#a78bfa" opacity="0.95">
+      <animate attributeName="y" values="98;202;176;138;98" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="968" y="144" width="12" height="3" rx="1.5" fill="#34d399" opacity="0.95">
+      <animate attributeName="y" values="144;209;152;142;144" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="986" y="196" width="12" height="3" rx="1.5" fill="#38bdf8" opacity="0.95">
+      <animate attributeName="y" values="196;180;158;123;196" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1004" y="201" width="12" height="3" rx="1.5" fill="#a78bfa" opacity="0.95">
+      <animate attributeName="y" values="201;170;153;121;201" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1022" y="185" width="12" height="3" rx="1.5" fill="#34d399" opacity="0.95">
+      <animate attributeName="y" values="185;179;127;165;185" dur="2.64s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1040" y="188" width="12" height="3" rx="1.5" fill="#38bdf8" opacity="0.95">
+      <animate attributeName="y" values="188;167;128;212;188" dur="2.92s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1058" y="198" width="12" height="3" rx="1.5" fill="#a78bfa" opacity="0.95">
+      <animate attributeName="y" values="198;140;171;215;198" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1076" y="182" width="12" height="3" rx="1.5" fill="#34d399" opacity="0.95">
+      <animate attributeName="y" values="182;143;210;195;182" dur="3.48s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1094" y="158" width="12" height="3" rx="1.5" fill="#38bdf8" opacity="0.95">
+      <animate attributeName="y" values="158;181;214;191;158" dur="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1112" y="164" width="12" height="3" rx="1.5" fill="#a78bfa" opacity="0.95">
+      <animate attributeName="y" values="164;211;205;200;164" dur="2.08s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <rect x="1130" y="194" width="12" height="3" rx="1.5" fill="#34d399" opacity="0.95">
+      <animate attributeName="y" values="194;214;209;197;194" dur="2.36s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+      </g>
+    </g>
+
+    <!-- Bottom shimmering accent bar -->
+    <rect x="0" y="334" width="1200" height="6" fill="url(#accentLine)"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="2" y="2" width="1196" height="336" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
